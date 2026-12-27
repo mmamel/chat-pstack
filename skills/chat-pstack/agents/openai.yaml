@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Pstack"
+  short_description: "Plan, debug, and verify software changes"
+  default_prompt: "Use $chat-pstack to choose a playbook for this task and verify the result."
